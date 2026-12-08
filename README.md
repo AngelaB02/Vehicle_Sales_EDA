@@ -6,11 +6,11 @@ At wholesale auto auctions, dealership acquisition teams use the **Manheim Marke
 Analyzing **505,072 cleaned 2015 wholesale auction records**, this case study examines which **car models, condition scores, mileage ranges, states, and buying months** regularly sell above or below MMR—turning those insights into practical purchasing rules for dealership acquisition teams.
 
 ### Core KPIs Defined
-**Price Spread (`selling_price - mmr`):** The net dollar difference above or below the MMR benchmark.
-**MMR Ratio (`selling_price / mmr`):** How close the final sale price is to market value (`1.0000` = exact match with MMR).
+* **Price Spread (`selling_price - mmr`):** The net dollar difference above or below the MMR benchmark.
+* **MMR Ratio (`selling_price / mmr`):** How close the final sale price is to market value (`1.0000` = exact match with MMR).
 
-**Tools Used:** SQL (DuckD, SQLite), Python (Pandas), Tableau Public
-**Full Analysis & SQL Queries:** [View Jupyter Notebook](vehicle-sales-data-analysis.ipynb) | [View on Kaggle](https://www.kaggle.com/code/angelab02/vehicle-sales-data-analysis)
+* **Tools Used:** SQL (DuckD, SQLite), Python (Pandas), Tableau Public
+* **Full Analysis & SQL Queries:** [View Jupyter Notebook](vehicle-sales-data-analysis.ipynb) | [View on Kaggle](https://www.kaggle.com/code/angelab02/vehicle-sales-data-analysis)
 
 ## 📊 Dashboard Preview
 ### Page 1: Executive Overview & Acquisition Strategy
