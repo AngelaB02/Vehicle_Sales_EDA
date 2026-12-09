@@ -14,6 +14,8 @@ Analyzing **505,072 cleaned 2015 wholesale auction records**, this case study ex
 
 
 ## 📊 Dashboard Preview
+[View on Tableau Public](https://public.tableau.com/app/profile/angela.b02/viz/VehicleSalesAnalysis_17964117288890/Dashboard1)
+
 ### Page 1: Executive Overview & Acquisition Strategy
 *(Covers overall 2015 KPIs, Top/Bottom 10 Vehicle Configurations, State Arbitrage, and Monthly Buying Windows)*
 ![Dashboard Page 1](Dashboard_1.png)
